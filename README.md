@@ -2,9 +2,15 @@
 
 ספריית סקילים ל-Cursor ולסוכנים.
 
-## מחשב מקומי
+## Cursor — חיבור אוטומטי (כבר הוגדר אצלך)
 
-התיקייה כבר אצלך בדיסק. ב-Cursor: הוסף לרשימת הסקילים את הנתיב המלא ל־`SKILL.md` של כל סקיל (למשל `.../agent-orchestrator/SKILL.md`).
+| רמה | מה נוצר |
+|-----|---------|
+| **מאגר `agent-skills`** | `.cursor/rules/agent-orchestrator.mdc` עם `alwaysApply: true` — כשפותחים את המאגר הזה, האורקסטרטור פעיל. |
+| | `AGENTS.md` — הנחיות לסוכן על המאגר. |
+| **משתמש (כל הפרויקטים)** | Junction: `C:\Users\LENOVO\.cursor\skills\agent-orchestrator` → תיקיית הסקיל האמיתית, כדי ש-Cursor יוכל לטעון את **agent-orchestrator** כסקיל גלובלי. |
+
+אם Cursor לא מציג את הסקיל: **Cursor Settings → Features → Agent / Skills** (לפי הגרסה שלך) וודא שסקילים מהתיקייה `~/.cursor/skills` נסרקים.
 
 ## GitHub — דחיפה ראשונה
 

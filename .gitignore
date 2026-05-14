@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.Python
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.wa-state.json
+dist/
+build/
+.venv/
+venv/

@@ -1,0 +1,3 @@
+[submodule "wa-whatsapp-agent"]
+	path = wa-whatsapp-agent
+	url = https://github.com/Asher-pro/wa-whatsapp-agent.git

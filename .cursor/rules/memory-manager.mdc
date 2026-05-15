@@ -1,0 +1,73 @@
+---
+description: >-
+  מנהל זיכרון — קורא ושומר זיכרונות מ-Obsidian Vault של זיון.
+  מופעל אוטומטית בתחילת כל שיחה וכשצריך לשמור מידע חדש.
+  Triggers: זיכרון, memory, שמור לזיכרון, קרא זיכרון, AI Memory.
+alwaysApply: true
+---
+
+# סקיל: מנהל זיכרון (Memory Manager)
+
+## מה עושה הסקיל
+- **קורא** את זיכרון המשתמש בתחילת כל שיחה
+- **שומר** תובנות חדשות אוטומטית בסוף עבודה משמעותית
+- **מקשר** בין פרויקטים שונים דרך הזיכרון המשותף
+
+## נתיבים קריטיים
+
+```
+VAULT     = C:\Users\LENOVO\zion-vault
+MEMORY    = C:\Users\LENOVO\zion-vault\AI Memory
+HISTORY   = C:\Users\LENOVO\zion-vault\Cursor History
+SCRIPT    = C:\Users\LENOVO\.claude\save_memory.py
+```
+
+## קריאת זיכרון — תמיד בתחילת שיחה
+
+קרא לפי הסדר:
+1. כל `.md` ב-`AI Memory\` — מכיל פרופיל משתמש + זיכרונות ממוינים לפי תאריך
+2. `Cursor History\INDEX.md` — מפת כל הפרויקטים
+3. אם פרויקט ספציפי עולה — קרא גם את הקובץ הרלוונטי ב-`Cursor History\`
+
+## שמירת זיכרון — מתי ואיך
+
+### מתי לשמור
+- הוגדרה הגדרה חדשה (כלי, API, env)
+- בוצעה פעולה חשובה (deploy, הגדרת שירות)
+- נוצר פרויקט חדש
+- התגלתה בעיה + פתרון
+
+### איך לשמור — כתוב קובץ MD חדש
+
+```python
+python C:\Users\LENOVO\.claude\save_memory.py
+```
+
+או צור קובץ ישירות:
+```
+C:\Users\LENOVO\zion-vault\AI Memory\YYYY-MM-DD — כותרת.md
+```
+
+### פורמט קובץ זיכרון
+```markdown
+---
+date: YYYY-MM-DD
+source: Antigravity
+tags: ["tag1", "tag2"]
+---
+
+# כותרת הזיכרון
+
+## מה קרה
+...
+
+## מה ידוע / הוגדר
+...
+
+## קישורים
+- [[קובץ קשור]]
+```
+
+## כלל על
+
+**אל תחכה לבקשה.** אם קרה משהו חשוב — שמור אותו.
